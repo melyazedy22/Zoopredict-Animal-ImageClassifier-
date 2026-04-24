@@ -1,0 +1,6 @@
+Flask==3.1.1
+flask-cors==5.1.1
+numpy==2.0.2
+pillow==11.2.1
+tensorflow==2.18.0
+tensorflow_intel==2.18.0
